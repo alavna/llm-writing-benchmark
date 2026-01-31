@@ -1,0 +1,25 @@
+{
+  "name": "llm-writing-benchmark",
+  "version": "1.0.0",
+  "description": "Benchmark tool for evaluating LLM writing quality checking — measures speed, accuracy, and cost across models",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.800.0",
+    "@google/generative-ai": "^0.24.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.0.0"
+  }
+}
